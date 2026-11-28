@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Dylan Larkin",
+    "away_goalie": "J. Dobes",
+    "away_goalie_gsaa": -5.82,
+    "away_goalscorer": "Cole Caufield",
+    "away_ml": -104,
+    "away_team": "Canadiens",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1795899358,
+    "game_date": "2026-11-28",
+    "game_time_et": "4:00 PM EST",
+    "home_b2b": "Yes",
+    "home_dark_horse": "Brett Howden",
+    "home_goalie": "A. Hill",
+    "home_goalie_gsaa": 2.41,
+    "home_goalscorer": "Trevor Connelly",
+    "home_ml": -106,
+    "home_team": "Golden Knights",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Under 6.5",
+    "pick_odds": -106,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "",
+    "wp_pick": "Golden Knights moneyline",
+    "wp_pick_team": "Golden Knights"
+  }
+]
