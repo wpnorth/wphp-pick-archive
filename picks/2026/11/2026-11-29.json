@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Blake Coleman",
+    "away_goalie": "F. Gustavsson",
+    "away_goalie_gsaa": 0.61,
+    "away_goalscorer": "Kirill Kaprizov",
+    "away_ml": -232,
+    "away_team": "Wild",
+    "confidence_tier": "Slight Lean",
+    "finalized_at_unix": 1795978550,
+    "game_date": "2026-11-29",
+    "game_time_et": "2:00 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "",
+    "home_goalie": "S. Knight",
+    "home_goalie_gsaa": 2.58,
+    "home_goalscorer": "Roman Kantserov",
+    "home_ml": 205,
+    "home_team": "Blackhawks",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": true,
+    "over_under": "Over 6.0",
+    "pick_odds": -126,
+    "pick_odds_type": "spread_+1.5",
+    "potd_reasoning": "",
+    "wp_pick": "Blackhawks +1.5",
+    "wp_pick_team": "Blackhawks"
+  }
+]
