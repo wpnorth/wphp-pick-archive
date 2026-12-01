@@ -1,0 +1,56 @@
+[
+  {
+    "away_score": 3,
+    "away_team": "Blackhawks",
+    "game_date": "2026-11-30",
+    "home_score": 2,
+    "home_team": "Jets",
+    "pick_result": "loss",
+    "wp_pick": "Jets moneyline"
+  },
+  {
+    "away_score": 0,
+    "away_team": "Canadiens",
+    "game_date": "2026-11-30",
+    "home_score": 1,
+    "home_team": "Mammoth",
+    "pick_result": "loss",
+    "wp_pick": "Canadiens moneyline"
+  },
+  {
+    "away_score": 2,
+    "away_team": "Flyers",
+    "game_date": "2026-11-30",
+    "home_score": 3,
+    "home_team": "Maple Leafs",
+    "pick_result": "loss",
+    "wp_pick": "Flyers moneyline"
+  },
+  {
+    "away_score": 5,
+    "away_team": "Blue Jackets",
+    "game_date": "2026-11-30",
+    "home_score": 3,
+    "home_team": "Penguins",
+    "pick_result": "win",
+    "wp_pick": "Blue Jackets +1.5"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Senators",
+    "game_date": "2026-11-30",
+    "home_score": 2,
+    "home_team": "Predators",
+    "pick_result": "win",
+    "wp_pick": "Senators moneyline"
+  },
+  {
+    "away_score": 5,
+    "away_team": "Hurricanes",
+    "game_date": "2026-11-30",
+    "home_score": 0,
+    "home_team": "Rangers",
+    "pick_result": "loss",
+    "wp_pick": "Rangers +1.5"
+  }
+]
