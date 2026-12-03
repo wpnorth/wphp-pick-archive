@@ -1,0 +1,29 @@
+[
+  {
+    "away_score": 3,
+    "away_team": "Penguins",
+    "game_date": "2026-12-02",
+    "home_score": 2,
+    "home_team": "Blues",
+    "pick_result": "loss",
+    "wp_pick": "Blues moneyline"
+  },
+  {
+    "away_score": 2,
+    "away_team": "Lightning",
+    "game_date": "2026-12-02",
+    "home_score": 1,
+    "home_team": "Canadiens",
+    "pick_result": "loss",
+    "wp_pick": "Canadiens moneyline"
+  },
+  {
+    "away_score": 5,
+    "away_team": "Jets",
+    "game_date": "2026-12-02",
+    "home_score": 6,
+    "home_team": "Mammoth",
+    "pick_result": "win",
+    "wp_pick": "Jets +1.5"
+  }
+]
