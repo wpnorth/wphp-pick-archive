@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Sam O'Reilly",
+    "away_goalie": "A. Vasilevskiy",
+    "away_goalie_gsaa": 3.47,
+    "away_goalscorer": "Jake Guentzel",
+    "away_ml": 124,
+    "away_team": "Lightning",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1796257550,
+    "game_date": "2026-12-02",
+    "game_time_et": "7:30 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "Dylan Larkin",
+    "home_goalie": "J. Fowler",
+    "home_goalie_gsaa": 10.53,
+    "home_goalscorer": "Cole Caufield",
+    "home_ml": -137,
+    "home_team": "Canadiens",
+    "is_pick_of_day": true,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Under 5.5",
+    "pick_odds": -137,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "Opponent missing 4 key players | Goalie advantage (+7.1 GSAA) | Model edge",
+    "wp_pick": "Canadiens moneyline",
+    "wp_pick_team": "Canadiens"
+  }
+]
