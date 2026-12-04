@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "Yes",
+    "away_dark_horse": "Alexander Wennberg",
+    "away_goalie": "Y. Askarov",
+    "away_goalie_gsaa": -1.93,
+    "away_goalscorer": "Macklin Celebrini",
+    "away_ml": 134,
+    "away_team": "Sharks",
+    "confidence_tier": "Slight Lean",
+    "finalized_at_unix": 1796428546,
+    "game_date": "2026-12-04",
+    "game_time_et": "7:00 PM EST",
+    "home_b2b": "Yes",
+    "home_dark_horse": "Jean-Gabriel Pageau",
+    "home_goalie": "S. Varlamov",
+    "home_goalie_gsaa": 0.41,
+    "home_goalscorer": "Bo Horvat",
+    "home_ml": -149,
+    "home_team": "Islanders",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": true,
+    "over_under": "Under 6.5",
+    "pick_odds": -170,
+    "pick_odds_type": "spread_+1.5",
+    "potd_reasoning": "",
+    "wp_pick": "Sharks +1.5",
+    "wp_pick_team": "Sharks"
+  }
+]
