@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Will Smith",
+    "away_goalie": "Y. Askarov",
+    "away_goalie_gsaa": -0.51,
+    "away_goalscorer": "Macklin Celebrini",
+    "away_ml": 122,
+    "away_team": "Sharks",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1796586950,
+    "game_date": "2026-12-06",
+    "game_time_et": "3:00 PM EST",
+    "home_b2b": "Yes",
+    "home_dark_horse": "Sidney Crosby",
+    "home_goalie": "S. Murashov",
+    "home_goalie_gsaa": -1.48,
+    "home_goalscorer": "Rickard Rakell",
+    "home_ml": -134,
+    "home_team": "Penguins",
+    "is_pick_of_day": true,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Under 6.5",
+    "pick_odds": -134,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "Model edge",
+    "wp_pick": "Penguins moneyline",
+    "wp_pick_team": "Penguins"
+  }
+]
