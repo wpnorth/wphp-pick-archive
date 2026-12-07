@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Parker Kelly",
+    "away_goalie": "I. Nabokov",
+    "away_goalie_gsaa": 0.0,
+    "away_goalscorer": "Artturi Lehkonen",
+    "away_ml": -145,
+    "away_team": "Avalanche",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1796666147,
+    "game_date": "2026-12-07",
+    "game_time_et": "1:00 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "",
+    "home_goalie": "I. Sorokin",
+    "home_goalie_gsaa": 13.39,
+    "home_goalscorer": "Bo Horvat",
+    "home_ml": 130,
+    "home_team": "Islanders",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Over 6.0",
+    "pick_odds": -145,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "",
+    "wp_pick": "Avalanche moneyline",
+    "wp_pick_team": "Avalanche"
+  }
+]
