@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "",
+    "away_goalie": "D. Tarasov",
+    "away_goalie_gsaa": 9.21,
+    "away_goalscorer": "Viktor Arvidsson",
+    "away_ml": 163,
+    "away_team": "Red Wings",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1796860546,
+    "game_date": "2026-12-09",
+    "game_time_et": "7:00 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "Arseny Gritsyuk",
+    "home_goalie": "C. Hellebuyck",
+    "home_goalie_gsaa": 7.66,
+    "home_goalscorer": "Jack Hughes",
+    "home_ml": -183,
+    "home_team": "Devils",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Over 6.0",
+    "pick_odds": -183,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "",
+    "wp_pick": "Devils moneyline",
+    "wp_pick_team": "Devils"
+  }
+]
