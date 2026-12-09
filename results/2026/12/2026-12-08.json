@@ -1,0 +1,92 @@
+[
+  {
+    "away_score": 2,
+    "away_team": "Avalanche",
+    "game_date": "2026-12-08",
+    "home_score": 5,
+    "home_team": "Blues",
+    "pick_result": "loss",
+    "wp_pick": "Avalanche moneyline"
+  },
+  {
+    "away_score": 5,
+    "away_team": "Golden Knights",
+    "game_date": "2026-12-08",
+    "home_score": 3,
+    "home_team": "Canadiens",
+    "pick_result": "win",
+    "wp_pick": "Golden Knights moneyline"
+  },
+  {
+    "away_score": 5,
+    "away_team": "Predators",
+    "game_date": "2026-12-08",
+    "home_score": 6,
+    "home_team": "Flames",
+    "pick_result": "loss",
+    "wp_pick": "Predators moneyline"
+  },
+  {
+    "away_score": 0,
+    "away_team": "Rangers",
+    "game_date": "2026-12-08",
+    "home_score": 6,
+    "home_team": "Hurricanes",
+    "pick_result": "win",
+    "wp_pick": "Hurricanes moneyline"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Flyers",
+    "game_date": "2026-12-08",
+    "home_score": 4,
+    "home_team": "Jets",
+    "pick_result": "loss",
+    "wp_pick": "Flyers moneyline"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Bruins",
+    "game_date": "2026-12-08",
+    "home_score": 7,
+    "home_team": "Panthers",
+    "pick_result": "win",
+    "wp_pick": "Panthers moneyline"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Blackhawks",
+    "game_date": "2026-12-08",
+    "home_score": 5,
+    "home_team": "Penguins",
+    "pick_result": "win",
+    "wp_pick": "Penguins moneyline"
+  },
+  {
+    "away_score": 1,
+    "away_team": "Ducks",
+    "game_date": "2026-12-08",
+    "home_score": 6,
+    "home_team": "Senators",
+    "pick_result": "win",
+    "wp_pick": "Senators moneyline"
+  },
+  {
+    "away_score": 4,
+    "away_team": "Kraken",
+    "game_date": "2026-12-08",
+    "home_score": 5,
+    "home_team": "Sharks",
+    "pick_result": "win",
+    "wp_pick": "Kraken +1.5"
+  },
+  {
+    "away_score": 5,
+    "away_team": "Oilers",
+    "game_date": "2026-12-08",
+    "home_score": 1,
+    "home_team": "Wild",
+    "pick_result": "loss",
+    "wp_pick": "Wild moneyline"
+  }
+]
