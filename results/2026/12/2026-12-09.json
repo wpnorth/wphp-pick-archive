@@ -1,0 +1,29 @@
+[
+  {
+    "away_score": 1,
+    "away_team": "Red Wings",
+    "game_date": "2026-12-09",
+    "home_score": 7,
+    "home_team": "Devils",
+    "pick_result": "win",
+    "wp_pick": "Devils moneyline"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Sharks",
+    "game_date": "2026-12-09",
+    "home_score": 6,
+    "home_team": "Kings",
+    "pick_result": "loss",
+    "wp_pick": "Sharks +1.5"
+  },
+  {
+    "away_score": 0,
+    "away_team": "Maple Leafs",
+    "game_date": "2026-12-09",
+    "home_score": 3,
+    "home_team": "Stars",
+    "pick_result": "loss",
+    "wp_pick": "Maple Leafs +1.5"
+  }
+]
