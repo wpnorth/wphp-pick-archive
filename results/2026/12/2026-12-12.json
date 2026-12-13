@@ -1,0 +1,119 @@
+[
+  {
+    "away_score": 2,
+    "away_team": "Capitals",
+    "game_date": "2026-12-12",
+    "home_score": 0,
+    "home_team": "Avalanche",
+    "pick_result": "loss",
+    "wp_pick": "Avalanche moneyline"
+  },
+  {
+    "away_score": 7,
+    "away_team": "Mammoth",
+    "game_date": "2026-12-12",
+    "home_score": 1,
+    "home_team": "Blackhawks",
+    "pick_result": "win",
+    "wp_pick": "Mammoth moneyline"
+  },
+  {
+    "away_score": 5,
+    "away_team": "Canadiens",
+    "game_date": "2026-12-12",
+    "home_score": 2,
+    "home_team": "Blue Jackets",
+    "pick_result": "loss",
+    "wp_pick": "Blue Jackets moneyline"
+  },
+  {
+    "away_score": 5,
+    "away_team": "Devils",
+    "game_date": "2026-12-12",
+    "home_score": 3,
+    "home_team": "Bruins",
+    "pick_result": "win",
+    "wp_pick": "Devils moneyline"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Canucks",
+    "game_date": "2026-12-12",
+    "home_score": 2,
+    "home_team": "Kings",
+    "pick_result": "loss",
+    "wp_pick": "Kings moneyline"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Predators",
+    "game_date": "2026-12-12",
+    "home_score": 2,
+    "home_team": "Kraken",
+    "pick_result": "win",
+    "wp_pick": "Predators moneyline"
+  },
+  {
+    "away_score": 2,
+    "away_team": "Penguins",
+    "game_date": "2026-12-12",
+    "home_score": 1,
+    "home_team": "Lightning",
+    "pick_result": "win",
+    "wp_pick": "Penguins +1.5"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Golden Knights",
+    "game_date": "2026-12-12",
+    "home_score": 4,
+    "home_team": "Maple Leafs",
+    "pick_result": "win",
+    "wp_pick": "Maple Leafs +1.5"
+  },
+  {
+    "away_score": 5,
+    "away_team": "Panthers",
+    "game_date": "2026-12-12",
+    "home_score": 4,
+    "home_team": "Red Wings",
+    "pick_result": "win",
+    "wp_pick": "Panthers moneyline"
+  },
+  {
+    "away_score": 2,
+    "away_team": "Ducks",
+    "game_date": "2026-12-12",
+    "home_score": 3,
+    "home_team": "Sabres",
+    "pick_result": "win",
+    "wp_pick": "Ducks +1.5"
+  },
+  {
+    "away_score": 1,
+    "away_team": "Oilers",
+    "game_date": "2026-12-12",
+    "home_score": 0,
+    "home_team": "Senators",
+    "pick_result": "win",
+    "wp_pick": "Oilers +1.5"
+  },
+  {
+    "away_score": 4,
+    "away_team": "Blues",
+    "game_date": "2026-12-12",
+    "home_score": 8,
+    "home_team": "Stars",
+    "pick_result": "win",
+    "wp_pick": "Stars moneyline"
+  },
+  {
+    "away_score": 1,
+    "away_team": "Jets",
+    "game_date": "2026-12-12",
+    "home_score": 3,
+    "home_team": "Wild",
+    "pick_result": "win",
+    "wp_pick": "Wild moneyline"
+  }
+]
