@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Jiri Kulich",
+    "away_goalie": "C. Ellis",
+    "away_goalie_gsaa": -3.85,
+    "away_goalscorer": "Tage Thompson",
+    "away_ml": 135,
+    "away_team": "Sabres",
+    "confidence_tier": "Slight Lean",
+    "finalized_at_unix": 1797274552,
+    "game_date": "2026-12-14",
+    "game_time_et": "2:00 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "Michael Amadio",
+    "home_goalie": "S. Ersson",
+    "home_goalie_gsaa": -1.72,
+    "home_goalscorer": "Shane Pinto",
+    "home_ml": -150,
+    "home_team": "Senators",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": true,
+    "over_under": "Over 6.0",
+    "pick_odds": -176,
+    "pick_odds_type": "spread_+1.5",
+    "potd_reasoning": "",
+    "wp_pick": "Sabres +1.5",
+    "wp_pick_team": "Sabres"
+  }
+]
