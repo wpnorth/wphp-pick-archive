@@ -1,0 +1,47 @@
+[
+  {
+    "away_score": 3,
+    "away_team": "Mammoth",
+    "game_date": "2026-12-14",
+    "home_score": 2,
+    "home_team": "Avalanche",
+    "pick_result": "win",
+    "wp_pick": "Mammoth +1.5"
+  },
+  {
+    "away_score": 1,
+    "away_team": "Oilers",
+    "game_date": "2026-12-14",
+    "home_score": 4,
+    "home_team": "Canadiens",
+    "pick_result": "loss",
+    "wp_pick": "Oilers +1.5"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Panthers",
+    "game_date": "2026-12-14",
+    "home_score": 4,
+    "home_team": "Flyers",
+    "pick_result": "win",
+    "wp_pick": "Flyers +1.5"
+  },
+  {
+    "away_score": 4,
+    "away_team": "Sabres",
+    "game_date": "2026-12-14",
+    "home_score": 3,
+    "home_team": "Senators",
+    "pick_result": "win",
+    "wp_pick": "Sabres +1.5"
+  },
+  {
+    "away_score": 2,
+    "away_team": "Canucks",
+    "game_date": "2026-12-14",
+    "home_score": 5,
+    "home_team": "Sharks",
+    "pick_result": "win",
+    "wp_pick": "Sharks moneyline"
+  }
+]
