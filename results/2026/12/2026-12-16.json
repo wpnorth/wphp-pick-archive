@@ -1,0 +1,29 @@
+[
+  {
+    "away_score": 3,
+    "away_team": "Islanders",
+    "game_date": "2026-12-16",
+    "home_score": 5,
+    "home_team": "Avalanche",
+    "pick_result": "win",
+    "wp_pick": "Avalanche moneyline"
+  },
+  {
+    "away_score": 2,
+    "away_team": "Canucks",
+    "game_date": "2026-12-16",
+    "home_score": 4,
+    "home_team": "Ducks",
+    "pick_result": "win",
+    "wp_pick": "Ducks moneyline"
+  },
+  {
+    "away_score": 4,
+    "away_team": "Sharks",
+    "game_date": "2026-12-16",
+    "home_score": 3,
+    "home_team": "Golden Knights",
+    "pick_result": "win",
+    "wp_pick": "Sharks +1.5"
+  }
+]
