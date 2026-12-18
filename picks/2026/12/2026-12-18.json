@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Anton Frondell",
+    "away_goalie": "D. Commesso",
+    "away_goalie_gsaa": 2.77,
+    "away_goalscorer": "Roman Kantserov",
+    "away_ml": 280,
+    "away_team": "Blackhawks",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1797616552,
+    "game_date": "2026-12-18",
+    "game_time_et": "1:00 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "Michael Amadio",
+    "home_goalie": "L. Ullmark",
+    "home_goalie_gsaa": 19.96,
+    "home_goalscorer": "Tim St\u00fctzle",
+    "home_ml": -326,
+    "home_team": "Senators",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Under 6.0",
+    "pick_odds": -326,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "",
+    "wp_pick": "Senators moneyline",
+    "wp_pick_team": "Senators"
+  }
+]
