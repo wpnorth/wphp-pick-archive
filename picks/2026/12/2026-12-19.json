@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "JJ Peterka",
+    "away_goalie": "M. DiPietro",
+    "away_goalie_gsaa": 9.11,
+    "away_goalscorer": "David Pastrnak",
+    "away_ml": 150,
+    "away_team": "Bruins",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1797699352,
+    "game_date": "2026-12-19",
+    "game_time_et": "12:00 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "Arseny Gritsyuk",
+    "home_goalie": "J. Allen",
+    "home_goalie_gsaa": -5.47,
+    "home_goalscorer": "Jack Hughes",
+    "home_ml": -167,
+    "home_team": "Devils",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Over 6.5",
+    "pick_odds": -167,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "",
+    "wp_pick": "Devils moneyline",
+    "wp_pick_team": "Devils"
+  }
+]
