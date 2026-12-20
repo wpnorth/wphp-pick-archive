@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Michael Amadio",
+    "away_goalie": "Linus Ullmark",
+    "away_goalie_gsaa": 18.99,
+    "away_goalscorer": "Shane Pinto",
+    "away_ml": -288,
+    "away_team": "Senators",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1797771348,
+    "game_date": "2026-12-20",
+    "game_time_et": "8:00 AM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "Anton Frondell",
+    "home_goalie": "Drew Commesso",
+    "home_goalie_gsaa": 4.24,
+    "home_goalscorer": "Roman Kantserov",
+    "home_ml": 250,
+    "home_team": "Blackhawks",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Under 6.0",
+    "pick_odds": -288,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "",
+    "wp_pick": "Senators moneyline",
+    "wp_pick_team": "Senators"
+  }
+]
