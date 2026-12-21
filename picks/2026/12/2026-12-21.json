@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Tom Wilson",
+    "away_goalie": "L. Thompson",
+    "away_goalie_gsaa": -1.46,
+    "away_goalscorer": "Alex Tuch",
+    "away_ml": -140,
+    "away_team": "Capitals",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1797879346,
+    "game_date": "2026-12-21",
+    "game_time_et": "2:00 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "Kirill Marchenko",
+    "home_goalie": "S. Bobrovsky",
+    "home_goalie_gsaa": -6.17,
+    "home_goalscorer": "Auston Matthews",
+    "home_ml": 127,
+    "home_team": "Maple Leafs",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Under 6.5",
+    "pick_odds": -140,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "",
+    "wp_pick": "Capitals moneyline",
+    "wp_pick_team": "Capitals"
+  }
+]
