@@ -1,0 +1,101 @@
+[
+  {
+    "away_score": 3,
+    "away_team": "Canadiens",
+    "game_date": "2026-12-22",
+    "home_score": 4,
+    "home_team": "Blue Jackets",
+    "pick_result": "win",
+    "wp_pick": "Blue Jackets +1.5"
+  },
+  {
+    "away_score": 1,
+    "away_team": "Golden Knights",
+    "game_date": "2026-12-22",
+    "home_score": 3,
+    "home_team": "Ducks",
+    "pick_result": "win",
+    "wp_pick": "Ducks +1.5"
+  },
+  {
+    "away_score": 2,
+    "away_team": "Bruins",
+    "game_date": "2026-12-22",
+    "home_score": 5,
+    "home_team": "Islanders",
+    "pick_result": "win",
+    "wp_pick": "Islanders moneyline"
+  },
+  {
+    "away_score": 5,
+    "away_team": "Sharks",
+    "game_date": "2026-12-22",
+    "home_score": 2,
+    "home_team": "Kraken",
+    "pick_result": "win",
+    "wp_pick": "Sharks moneyline"
+  },
+  {
+    "away_score": 2,
+    "away_team": "Blues",
+    "game_date": "2026-12-22",
+    "home_score": 1,
+    "home_team": "Lightning",
+    "pick_result": "win",
+    "wp_pick": "Blues +1.5"
+  },
+  {
+    "away_score": 4,
+    "away_team": "Sabres",
+    "game_date": "2026-12-22",
+    "home_score": 3,
+    "home_team": "Penguins",
+    "pick_result": "win",
+    "wp_pick": "Sabres moneyline"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Jets",
+    "game_date": "2026-12-22",
+    "home_score": 2,
+    "home_team": "Predators",
+    "pick_result": "loss",
+    "wp_pick": "Predators moneyline"
+  },
+  {
+    "away_score": 2,
+    "away_team": "Devils",
+    "game_date": "2026-12-22",
+    "home_score": 3,
+    "home_team": "Rangers",
+    "pick_result": "loss",
+    "wp_pick": "Devils moneyline"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Maple Leafs",
+    "game_date": "2026-12-22",
+    "home_score": 6,
+    "home_team": "Red Wings",
+    "pick_result": "win",
+    "wp_pick": "Red Wings moneyline"
+  },
+  {
+    "away_score": 2,
+    "away_team": "Flames",
+    "game_date": "2026-12-22",
+    "home_score": 5,
+    "home_team": "Stars",
+    "pick_result": "win",
+    "wp_pick": "Stars moneyline"
+  },
+  {
+    "away_score": 9,
+    "away_team": "Kings",
+    "game_date": "2026-12-22",
+    "home_score": 3,
+    "home_team": "Wild",
+    "pick_result": "loss",
+    "wp_pick": "Wild moneyline"
+  }
+]
