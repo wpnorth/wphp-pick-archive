@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Anthony Cirelli",
+    "away_goalie": "A. Vasilevskiy",
+    "away_goalie_gsaa": 5.62,
+    "away_goalscorer": "Jake Guentzel",
+    "away_ml": -116,
+    "away_team": "Lightning",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1798325751,
+    "game_date": "2026-12-26",
+    "game_time_et": "6:00 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "Brad Marchand",
+    "home_goalie": "J. Markstrom",
+    "home_goalie_gsaa": 5.45,
+    "home_goalscorer": "Brady Tkachuk",
+    "home_ml": 105,
+    "home_team": "Panthers",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Over 6.0",
+    "pick_odds": -116,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "",
+    "wp_pick": "Lightning moneyline",
+    "wp_pick_team": "Lightning"
+  }
+]
