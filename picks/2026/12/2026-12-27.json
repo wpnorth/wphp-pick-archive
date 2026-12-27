@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Trevor Zegras",
+    "away_goalie": "J. Woll",
+    "away_goalie_gsaa": 2.02,
+    "away_goalscorer": "Tyson Foerster",
+    "away_ml": -138,
+    "away_team": "Flyers",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1798401351,
+    "game_date": "2026-12-27",
+    "game_time_et": "3:00 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "Patrick Kane",
+    "home_goalie": "S. Knight",
+    "home_goalie_gsaa": -5.68,
+    "home_goalscorer": "Roman Kantserov",
+    "home_ml": 125,
+    "home_team": "Blackhawks",
+    "is_pick_of_day": true,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Under 6.0",
+    "pick_odds": -138,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "Model edge | Goalie advantage (+7.7 GSAA) | Opponent missing 1 key players",
+    "wp_pick": "Flyers moneyline",
+    "wp_pick_team": "Flyers"
+  }
+]
