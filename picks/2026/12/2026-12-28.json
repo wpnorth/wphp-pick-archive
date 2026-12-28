@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Trevor Connelly",
+    "away_goalie": "C. Hart",
+    "away_goalie_gsaa": -2.45,
+    "away_goalscorer": "William Karlsson",
+    "away_ml": 135,
+    "away_team": "Golden Knights",
+    "confidence_tier": "Confident",
+    "finalized_at_unix": 1798484151,
+    "game_date": "2026-12-28",
+    "game_time_et": "2:00 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "Blake Coleman",
+    "home_goalie": "F. Gustavsson",
+    "home_goalie_gsaa": -5.64,
+    "home_goalscorer": "Kirill Kaprizov",
+    "home_ml": -150,
+    "home_team": "Wild",
+    "is_pick_of_day": false,
+    "is_strong_favourite": false,
+    "is_underdog_pick": false,
+    "over_under": "Over 6.0",
+    "pick_odds": -150,
+    "pick_odds_type": "h2h",
+    "potd_reasoning": "",
+    "wp_pick": "Wild moneyline",
+    "wp_pick_team": "Wild"
+  }
+]
