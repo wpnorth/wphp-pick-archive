@@ -1,0 +1,31 @@
+[
+  {
+    "away_b2b": "No",
+    "away_dark_horse": "Brad Marchand",
+    "away_goalie": "A. Schmid",
+    "away_goalie_gsaa": -0.74,
+    "away_goalscorer": "Sam Reinhart",
+    "away_ml": -138,
+    "away_team": "Panthers",
+    "confidence_tier": "Slight Lean",
+    "finalized_at_unix": 1798829754,
+    "game_date": "2027-01-01",
+    "game_time_et": "2:00 PM EST",
+    "home_b2b": "No",
+    "home_dark_horse": "Mavrik Bourque",
+    "home_goalie": "J. Annunen",
+    "home_goalie_gsaa": -3.19,
+    "home_goalscorer": "Filip Forsberg",
+    "home_ml": 125,
+    "home_team": "Predators",
+    "is_pick_of_day": true,
+    "is_strong_favourite": false,
+    "is_underdog_pick": true,
+    "over_under": "Over 6.0",
+    "pick_odds": -362,
+    "pick_odds_type": "spread_+2.5",
+    "potd_reasoning": "Model vs market | Model edge | Underdog value detected",
+    "wp_pick": "Predators +2.5",
+    "wp_pick_team": "Predators"
+  }
+]
