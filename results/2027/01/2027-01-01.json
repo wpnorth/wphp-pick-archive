@@ -1,0 +1,47 @@
+[
+  {
+    "away_score": 2,
+    "away_team": "Bruins",
+    "game_date": "2027-01-01",
+    "home_score": 3,
+    "home_team": "Blackhawks",
+    "pick_result": "win",
+    "wp_pick": "Blackhawks moneyline"
+  },
+  {
+    "away_score": 1,
+    "away_team": "Devils",
+    "game_date": "2027-01-01",
+    "home_score": 3,
+    "home_team": "Ducks",
+    "pick_result": "win",
+    "wp_pick": "Ducks moneyline"
+  },
+  {
+    "away_score": 5,
+    "away_team": "Wild",
+    "game_date": "2027-01-01",
+    "home_score": 2,
+    "home_team": "Penguins",
+    "pick_result": "win",
+    "wp_pick": "Wild -1.5"
+  },
+  {
+    "away_score": 3,
+    "away_team": "Panthers",
+    "game_date": "2027-01-01",
+    "home_score": 4,
+    "home_team": "Predators",
+    "pick_result": "win",
+    "wp_pick": "Predators +2.5"
+  },
+  {
+    "away_score": 2,
+    "away_team": "Flyers",
+    "game_date": "2027-01-01",
+    "home_score": 1,
+    "home_team": "Sharks",
+    "pick_result": "win",
+    "wp_pick": "Flyers +1.5"
+  }
+]
